@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/RajnandiniV/DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/RajnandiniV/DSA-Practice/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/RajnandiniV/DSA-Practice/tree/master/0013-roman-to-integer) |
+| [0172-factorial-trailing-zeroes](https://github.com/RajnandiniV/DSA-Practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/RajnandiniV/DSA-Practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/RajnandiniV/DSA-Practice/tree/master/0202-happy-number) |
 ## Two Pointers
