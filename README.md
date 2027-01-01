@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/RajnandiniV/DSA-Practice/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/RajnandiniV/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0994-rotting-oranges](https://github.com/RajnandiniV/DSA-Practice/tree/master/0994-rotting-oranges) |
+| [1929-concatenation-of-array](https://github.com/RajnandiniV/DSA-Practice/tree/master/1929-concatenation-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/RajnandiniV/DSA-Practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Backtracking
 |  |
@@ -223,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/RajnandiniV/DSA-Practice/tree/master/0278-first-bad-version) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/RajnandiniV/DSA-Practice/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
